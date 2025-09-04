@@ -1,0 +1,27 @@
+# Core LangChain packages
+langchain==0.2.16
+langchain-openai==0.1.23
+langchain-community==0.2.16
+langchain-pinecone==0.1.0
+langchain-text-splitters==0.0.1
+
+# OpenAI and Pinecone
+openai==1.51.2
+pinecone==3.0.3
+
+# Web framework
+fastapi==0.115.5
+uvicorn==0.32.1
+
+# Configuration and utilities
+python-dotenv==1.0.1
+pydantic==2.9.2
+tenacity==9.0.0
+
+# PDF processing
+pypdf==5.1.0
+
+# Additional dependencies
+typing-extensions==4.12.2
+pytest==8.3.3
+requests==2.32.3
